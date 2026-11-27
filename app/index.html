@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="24 real Black Friday and Cyber Monday deals, checked Nov 27, 2026 at their stores. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">🔥 DealHunt</p>
+    <h1>Black Friday 2026 deal finder</h1>
+    <p class="sub">Real deals, checked at the store on <strong>Nov 27, 2026</strong> — every price read from the store's own Black Friday page or a deals source that names the store. Cyber Monday runs to Nov 30.</p>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+<main class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search">Search
+      <input id="q" type="search" placeholder="Try “headphones”, “TV”, “LEGO”… " autocomplete="off">
+    </label>
+    <label>Category
+      <select id="cat"><option value="">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="">All stores</option></select>
+    </label>
+    <label>Min. discount
+      <select id="min">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="pct">Biggest discount</option>
+        <option value="save">Biggest saving ($)</option>
+        <option value="price">Lowest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <button id="reset" type="button">Clear filters</button>
+  </section>
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid"></section>
+  <p class="empty" id="empty" hidden>No deals match. Try clearing the search or lowering the minimum discount.</p>
+  <section class="how">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><span class="pill hot">🔥 Rare low</span> — 50% or more below the usual price.</li>
+      <li><span class="pill good">✅ Strong deal</span> — 35–49% below the usual price.</li>
+      <li><span class="pill ok">👍 Solid saving</span> — 20–34% below the usual price.</li>
+      <li><span class="pill meh">⚠️ Routine sale</span> — under 20% off: a small cut, only worth it if you need it now.</li>
+    </ul>
+    <p>Every discount is computed from the two prices shown, so the maths always adds up. Each card names where its price was read and when; prices move during the sale, so check the store page before you buy.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <p>DealHunt is an independent deal finder, not affiliated with any store named here. Store names and product names belong to their owners. Prices checked Nov 27, 2026 (CST); sources are named on each deal.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
